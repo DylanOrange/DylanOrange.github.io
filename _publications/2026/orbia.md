@@ -7,6 +7,7 @@ pub: "arXiv"
 pub_date: "2026"
 
 cover: assets/images/covers/orbia.png
+cover_pos: "left center"
 
 authors:
 - <strong>Dongyue Lu*</strong>
