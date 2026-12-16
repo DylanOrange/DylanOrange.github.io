@@ -1,7 +1,8 @@
 ---
 title: "3D and 4D World Modeling: A Survey"
 date: 2025-12-15
-selected: true
+selected: false
+topic: video
 
 pub: "arXiv"
 pub_post: ", "
@@ -18,11 +19,25 @@ authors:
 - Dekai Zhu*
 - <strong>Dongyue Lu*</strong>
 - Wei Yin*
-- et al.
+- Xiaotao Hu
+- Mingkai Jia
+- Junyuan Deng
+- Kaiwen Zhang
+- Yang Wu
+- Tianyi Yan
+- Shenyuan Gao
+- Song Wang
+- Linfeng Li
+- Liang Pan
+- Yong Liu
+- Jianke Zhu
+- Wei Tsang Ooi
+- Steven C. H. Hoi
+- Ziwei Liu
 
 links:
   Project: https://worldbench.github.io/survey
   Paper: https://arxiv.org/abs/2509.07996
-  GitHub: https://github.com/worldbench/survey
+  GitHub: https://github.com/worldbench/awesome-3d-4d-world-models
 ---
 

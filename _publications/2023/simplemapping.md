@@ -1,7 +1,7 @@
 ---
 title: "SimpleMapping: Real-Time Visual-Inertial Dense Mapping with Deep Multi-View Stereo"
 date: 2023-01-05
-selected: true
+selected: false
 
 pub: "ISMAR"
 pub_post: ","

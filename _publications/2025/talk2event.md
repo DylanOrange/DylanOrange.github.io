@@ -1,7 +1,8 @@
 ---
 title: "Talk2Event: Grounded Understanding of Dynamic Scenes from Event Cameras"
 date: 2025-12-03
-selected: true
+selected: false
+topic: driving
 
 pub: "NeurIPS"
 pub_date: "2025"
@@ -24,5 +25,6 @@ authors:
 links:
   Project: https://talk2event.github.io/
   Paper: https://arxiv.org/abs/2507.17664
+  Code: https://github.com/worldbench/Talk2Event
+  Data: https://huggingface.co/datasets/talk2event/dataset
 ---
-

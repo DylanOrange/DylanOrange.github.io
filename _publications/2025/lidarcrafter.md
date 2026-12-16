@@ -1,7 +1,8 @@
 ---
 title: "LiDARCrafter: Dynamic 4D World Modeling from LiDAR Sequences"
 date: 2025-12-10
-selected: true
+selected: false
+topic: driving
 
 pub: "AAAI"
 pub_date: "2026"
@@ -24,5 +25,5 @@ links:
   Project: https://lidarcrafter.github.io/
   Paper: https://arxiv.org/abs/2508.03692
   Code: https://github.com/worldbench/lidarcrafter
+  Models: https://huggingface.co/LiDARCrafter/LiDARCrafter/tree/main
 ---
-

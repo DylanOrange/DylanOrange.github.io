@@ -2,6 +2,8 @@
 title: "See4D: Pose-Free 4D Generation via Auto-Regressive Video Inpainting"
 date: 2026-03-20
 selected: true
+topic: 3d
+featured_order: 4
 
 pub: "Eurographics"
 pub_date: "2026"

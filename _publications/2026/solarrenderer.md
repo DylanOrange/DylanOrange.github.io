@@ -2,6 +2,8 @@
 title: "SolarRenderer: Few-Step Generative Reference Rendering"
 date: 2026-12-02
 selected: true
+topic: video
+featured_order: 2
 
 pub: "arXiv"
 pub_date: "2026"
@@ -23,4 +25,6 @@ links:
   Project: https://enderfga.cn/SolarRenderer
   Paper: https://arxiv.org/abs/2610.28630
   Code: https://github.com/Enderfga/SolarRenderer
+  Data: https://huggingface.co/datasets/Enderfga/SolarRenderer-Data
+  Models: https://huggingface.co/Enderfga/SolarRenderer
 ---

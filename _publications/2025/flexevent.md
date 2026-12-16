@@ -1,7 +1,8 @@
 ---
 title: "FlexEvent: Towards Flexible Event-Frame Object Detection at Varying Operational Frequencies"
 date: 2025-12-04
-selected: true
+selected: false
+topic: driving
 
 pub: "NeurIPS"
 pub_date: "2025"
@@ -21,5 +22,5 @@ links:
   Project: https://flexevent.github.io
   Paper: https://arxiv.org/abs/2412.06708
   Code: https://github.com/DylanOrange/flexevent
+  Models: https://huggingface.co/datasets/dylanorange/FlexEvent/tree/main/checkpoints
 ---
-

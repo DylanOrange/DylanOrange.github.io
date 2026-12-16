@@ -1,0 +1,13 @@
+<section class="my-3 bg-white shadow-sm rounded-xl">
+    <h6 class="p-3 mb-0 border-bottom border-gray">
+        <i class="fas fa-award"></i> Honors &amp; Service
+    </h6>
+    <dl class="mb-0 px-3 py-2 small">
+        {% for entry in site.data.profile.honors_and_service %}
+        <div class="py-1">
+            <dt class="d-inline mr-2">{{ entry[0] }}</dt>
+            <dd class="d-inline">{{ entry[1] | escape }}</dd>
+        </div>
+        {% endfor %}
+    </dl>
+</section>

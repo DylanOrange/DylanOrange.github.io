@@ -1,7 +1,7 @@
 ---
 title: "EventFly: Event Camera Perception from Ground to the Sky"
 date: 2025-06-06
-selected: true
+selected: false
 
 pub: "CVPR"
 pub_post: ","

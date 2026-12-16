@@ -9,3 +9,5 @@ pages:
   url: /#news
 - name: Publications
   url: /#publications
+- name: Experience
+  url: /#experience

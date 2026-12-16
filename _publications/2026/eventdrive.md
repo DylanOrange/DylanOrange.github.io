@@ -1,7 +1,8 @@
 ---
 title: "EventDrive: Event Cameras for Vision-Language Driving Intelligence"
 date: 2026-01-02
-selected: true
+selected: false
+topic: driving
 
 pub: "CVPR"
 pub_date: "2026"
@@ -21,6 +22,7 @@ authors:
 
 links:
   Project: https://dylanorange.github.io/projects/eventdrive
-  Paper: https://dylanorange.github.io/projects/eventdrive/static/files/EventDrive.pdf
+  Paper: https://arxiv.org/abs/2606.18242
   Data: https://huggingface.co/datasets/dylanorange/EventDrive
+  Toolkit: https://huggingface.co/datasets/dylanorange/EventDrive/tree/main/scripts
 ---

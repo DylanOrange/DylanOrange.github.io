@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" font-family="Arial, sans-serif">
+  <title>Event–frame fusion research overview</title>
+  <rect width="400" height="320" fill="#fff"/>
+  <text x="200" y="45" fill="#243855" font-size="31" font-weight="bold" text-anchor="middle">Event–Frame Fusion</text>
+  <path d="M48 100V260" fill="none" stroke="#9eafc3" stroke-width="5"/>
+  <g font-size="24" font-weight="bold">
+    <rect x="22" y="71" width="356" height="58" rx="15" fill="#e2f0ff"/>
+    <circle cx="48" cy="100" r="11" fill="#347acc"/>
+    <text x="72" y="109" fill="#215796">FlexEvent</text>
+    <rect x="22" y="151" width="356" height="58" rx="15" fill="#e2f6f0"/>
+    <circle cx="48" cy="180" r="11" fill="#19947d"/>
+    <text x="72" y="189" fill="#136555">Talk2Event</text>
+    <rect x="22" y="231" width="356" height="58" rx="15" fill="#fff1d9"/>
+    <circle cx="48" cy="260" r="11" fill="#e19830"/>
+    <text x="72" y="269" fill="#9b5916">EventDrive</text>
+  </g>
+  <g text-anchor="end" font-size="22" fill="#35445c">
+    <text x="356" y="108">Perception</text>
+    <text x="356" y="188">Reasoning</text>
+    <text x="356" y="268">Planning</text>
+  </g>
+</svg>

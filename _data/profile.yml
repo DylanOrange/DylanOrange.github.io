@@ -5,12 +5,11 @@ navbar_name: "Dongyue Lu"
 positions:
 - name: Ph.D. Student
 - name: National University of Singapore
-  logo: /assets/images/badges/MIT_Social_circle.png  # Logo is optional
 
 
 email: "dongyue.lu@u.nus.edu"
 # cv_link: link-to-your-cv-file
-gscholar: bhEJsGoAAAAJ&hl  # This is an example, replace it with your own Google Scholar ID
+gscholar: bhEJsGoAAAAJ&hl=en
 github: DylanOrange
 # twitter: your_twitter_id  # Do not include the '@' symbol
 # wechat_qrcode: /assets/images/etc/wechat.jpg
@@ -27,18 +26,34 @@ short_bio: >-
     <a href="https://www.comp.nus.edu.sg/~ooiwt/" target="_blank">Prof. Wei Tsang Ooi</a>
     and
     <a href="https://www.etis-lab.fr/2022/01/17/simon-chane-camille/" target="_blank">Prof. Camille Simon Chane</a>.
-    Previously, I conducted research with Prof. Stefan Leutenegger
-    and Prof. Matthias Nießner
-    at the Technical University of Munich (TUM),
-    where I earned an M.Sc. in Robotics, Cognition, and Intelligence (with distinction).
-    I also hold a B.Eng. in Vehicle Engineering from Tongji University, Shanghai.
-
   </p>
   <p>
-    My research lies at the intersection of <strong>3D computer vision</strong> and <strong>multimodal, large-scale deep learning</strong>. 
-    I explore how heterogeneous signals, including language, depth maps, point clouds, and event streams, 
-    can be fused to perceive, model, reason about, and generate rich 3D environments.
+    My research focuses on <strong>generative modeling, with an emphasis on controllable video generation and interactive world models</strong>.
   </p>
+  <p>
+    Previously, I worked with Prof. Stefan Leutenegger and Prof. Matthias Nießner at the Technical University of Munich (TUM), where I earned my M.Sc. with distinction. I received my B.Eng. from Tongji University.
+  </p>
+
+experience:
+  - name: Tencent, LightSpeed Studios
+    logo: /assets/images/badges/tencent.png
+    position: Research Intern
+    date: Jun. 2026 – Present
+    topic: Interactive video world models
+    projects:
+      - name: DONK
+        logo: /assets/images/badges/donk.png
+        url: https://enderfga.cn/DONK/
+      - name: SolarRenderer
+        logo: /assets/images/badges/solar.png
+        url: https://enderfga.cn/SolarRenderer/
+      - name: Orbia
+        logo: /assets/images/badges/orbia.svg
+        url: https://orbia-bench.github.io/
+
+honors_and_service:
+  Honors: NUS SoC Research Achievement Awards (2025) · NUS Research Scholarship (2023)
+  Reviewer: CVPR, ECCV, NeurIPS, ICLR, ICML, AAAI, WACV, ISMAR, TPAMI, IJCV
 
 portrait_url: /assets/images/photos/me.jpg
 portrait_cat_urls:

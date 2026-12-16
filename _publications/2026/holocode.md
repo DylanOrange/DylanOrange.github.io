@@ -1,7 +1,8 @@
 ---
 title: "HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation"
 date: 2026-12-01
-selected: true
+selected: false
+topic: 3d
 
 pub: "NeurIPS"
 pub_date: "2026"
@@ -16,10 +17,13 @@ authors:
 - Zhengyuan Yang
 - Xiaofei Wang
 - Kevin Lin
-- et al.
+- Zhendong Wang
+- Yu Yang
+- Lijuan Wang
 
 links:
   Project: https://holocode3d.github.io/
   Paper: https://arxiv.org/abs/2612.11499
   Code: https://github.com/holocode3d/HoloCode
+  Models: https://huggingface.co/collections/HoloCode/holocode
 ---

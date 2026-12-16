@@ -1,7 +1,8 @@
 ---
 title: "GEAL: Generalizable 3D Affordance Learning with Cross-Modal Consistency"
 date: 2025-06-07
-selected: true
+selected: false
+topic: 3d
 
 pub: "CVPR"
 pub_post: ","
