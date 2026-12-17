@@ -6,8 +6,8 @@ topic: video
 featured_order: 1
 author_limit: 7
 
-pub: "arXiv"
-pub_date: "2026"
+pub: "ICLR"
+pub_date: "2027"
 
 cover: assets/images/covers/orbia.png
 cover_pos: "left center"
